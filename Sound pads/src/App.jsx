@@ -1,5 +1,5 @@
 import React from "react"
-import padsData from "./pads"
+import padsData from "./pads.js"
 import Pad from "./Pad"
 
 export default function App() {
